@@ -1,0 +1,23 @@
+[project]
+name = "bilevel-mpcc-imaging"
+version = "0.1.0"
+description = "Bilevel TV hyperparameter learning experiments for the SIAM paper"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pympcc[all]",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+    "pillow>=9.0",
+    "scikit-image>=0.20",
+    "numba>=0.65.0",
+    "cyipopt>=1.7.0",
+]
+
+[dependency-groups]
+dev = [
+    "cython>=3.2.4",
+    "pytest>=9.0.3",
+    "setuptools>=82.0.1",
+]

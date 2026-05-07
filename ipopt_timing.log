@@ -1,0 +1,365 @@
+Total number of variables............................:     6145
+                     variables with only lower bounds:     1024
+                variables with lower and upper bounds:        1
+                     variables with only upper bounds:        0
+Total number of equality constraints.................:     5120
+Total number of inequality constraints...............:     3072
+        inequality constraints with only lower bounds:     2048
+   inequality constraints with lower and upper bounds:        0
+        inequality constraints with only upper bounds:     1024
+
+
+Number of Iterations....: 14
+
+                                   (scaled)                 (unscaled)
+Objective...............:   5.0211412493725129e-03    5.0211412493725129e-03
+Dual infeasibility......:   1.8043497427385480e-03    1.8043497427385480e-03
+Constraint violation....:   5.2303559470484769e-06    5.2303559470484769e-06
+Variable bound violation:   0.0000000000000000e+00    0.0000000000000000e+00
+Complementarity.........:   9.6628600754218571e-07    9.6628600754218571e-07
+Overall NLP error.......:   1.8043497427385480e-03    1.8043497427385480e-03
+
+
+Number of objective function evaluations             = 15
+Number of objective gradient evaluations             = 15
+Number of equality constraint evaluations            = 15
+Number of inequality constraint evaluations          = 15
+Number of equality constraint Jacobian evaluations   = 15
+Number of inequality constraint Jacobian evaluations = 15
+Number of Lagrangian Hessian evaluations             = 0
+Total seconds in IPOPT (w/o function evaluations)    =      0.147
+Total seconds in NLP function evaluations            =      0.027
+
+
+Timing Statistics:
+
+OverallAlgorithm....................:      0.169 (sys:      0.004 wall:      0.174)
+ PrintProblemStatistics.............:      0.000 (sys:      0.000 wall:      0.000)
+ InitializeIterates.................:      0.015 (sys:      0.001 wall:      0.017)
+ UpdateHessian......................:      0.001 (sys:      0.000 wall:      0.001)
+ OutputIteration....................:      0.000 (sys:      0.000 wall:      0.000)
+ UpdateBarrierParameter.............:      0.112 (sys:      0.002 wall:      0.114)
+ ComputeSearchDirection.............:      0.013 (sys:      0.000 wall:      0.013)
+ ComputeAcceptableTrialPoint........:      0.005 (sys:      0.000 wall:      0.005)
+ AcceptTrialPoint...................:      0.000 (sys:      0.000 wall:      0.000)
+ CheckConvergence...................:      0.023 (sys:      0.001 wall:      0.024)
+PDSystemSolverTotal.................:      0.119 (sys:      0.001 wall:      0.121)
+ PDSystemSolverSolveOnce............:      0.114 (sys:      0.001 wall:      0.115)
+ ComputeResiduals...................:      0.005 (sys:      0.000 wall:      0.005)
+ StdAugSystemSolverMultiSolve.......:      0.113 (sys:      0.002 wall:      0.115)
+ LinearSystemScaling................:      0.000 (sys:      0.000 wall:      0.000)
+ LinearSystemSymbolicFactorization..:      0.002 (sys:      0.000 wall:      0.002)
+ LinearSystemFactorization..........:      0.048 (sys:      0.001 wall:      0.049)
+ LinearSystemBackSolve..............:      0.061 (sys:      0.000 wall:      0.061)
+ LinearSystemStructureConverter.....:      0.000 (sys:      0.000 wall:      0.000)
+  LinearSystemStructureConverterInit:      0.000 (sys:      0.000 wall:      0.000)
+QualityFunctionSearch...............:      0.005 (sys:      0.001 wall:      0.006)
+TryCorrector........................:      0.000 (sys:      0.000 wall:      0.000)
+Task1...............................:      0.001 (sys:      0.000 wall:      0.001)
+Task2...............................:      0.002 (sys:      0.000 wall:      0.002)
+Task3...............................:      0.000 (sys:      0.000 wall:      0.000)
+Task4...............................:      0.000 (sys:      0.000 wall:      0.000)
+Task5...............................:      0.001 (sys:      0.000 wall:      0.001)
+Task6...............................:      0.000 (sys:      0.000 wall:      0.000)
+Function Evaluations................:      0.026 (sys:      0.001 wall:      0.027)
+ Objective function.................:      0.000 (sys:      0.000 wall:      0.000)
+ Objective function gradient........:      0.000 (sys:      0.000 wall:      0.000)
+ Equality constraints...............:      0.003 (sys:      0.000 wall:      0.003)
+ Inequality constraints.............:      0.000 (sys:      0.000 wall:      0.000)
+ Equality constraint Jacobian.......:      0.023 (sys:      0.000 wall:      0.023)
+ Inequality constraint Jacobian.....:      0.000 (sys:      0.000 wall:      0.000)
+ Lagrangian Hessian.................:      0.000 (sys:      0.000 wall:      0.000)
+
+EXIT: Optimal Solution Found.
+Total number of variables............................:     6145
+                     variables with only lower bounds:     1024
+                variables with lower and upper bounds:        1
+                     variables with only upper bounds:        0
+Total number of equality constraints.................:     5120
+Total number of inequality constraints...............:     3072
+        inequality constraints with only lower bounds:     2048
+   inequality constraints with lower and upper bounds:        0
+        inequality constraints with only upper bounds:     1024
+
+
+Number of Iterations....: 80
+
+                                   (scaled)                 (unscaled)
+Objective...............:   3.2369062130712684e-03    3.2369062130712684e-03
+Dual infeasibility......:   2.4495026147660498e-04    2.4495026147660498e-04
+Constraint violation....:   5.2776648269405859e-05    5.2776648269405859e-05
+Variable bound violation:   0.0000000000000000e+00    0.0000000000000000e+00
+Complementarity.........:   4.6008175162897046e-08    4.6008175162897046e-08
+Overall NLP error.......:   2.4495026147660498e-04    2.4495026147660498e-04
+
+
+Number of objective function evaluations             = 153
+Number of objective gradient evaluations             = 81
+Number of equality constraint evaluations            = 153
+Number of inequality constraint evaluations          = 154
+Number of equality constraint Jacobian evaluations   = 81
+Number of inequality constraint Jacobian evaluations = 81
+Number of Lagrangian Hessian evaluations             = 0
+Total seconds in IPOPT (w/o function evaluations)    =      0.955
+Total seconds in NLP function evaluations            =      0.152
+
+
+Timing Statistics:
+
+OverallAlgorithm....................:      1.087 (sys:      0.011 wall:      1.107)
+ PrintProblemStatistics.............:      0.000 (sys:      0.000 wall:      0.000)
+ InitializeIterates.................:      0.006 (sys:      0.000 wall:      0.006)
+ UpdateHessian......................:      0.010 (sys:      0.000 wall:      0.010)
+ OutputIteration....................:      0.000 (sys:      0.000 wall:      0.000)
+ UpdateBarrierParameter.............:      0.736 (sys:      0.007 wall:      0.749)
+ ComputeSearchDirection.............:      0.150 (sys:      0.001 wall:      0.152)
+ ComputeAcceptableTrialPoint........:      0.050 (sys:      0.002 wall:      0.052)
+ AcceptTrialPoint...................:      0.002 (sys:      0.000 wall:      0.002)
+ CheckConvergence...................:      0.133 (sys:      0.001 wall:      0.135)
+PDSystemSolverTotal.................:      0.867 (sys:      0.005 wall:      0.878)
+ PDSystemSolverSolveOnce............:      0.835 (sys:      0.004 wall:      0.846)
+ ComputeResiduals...................:      0.028 (sys:      0.000 wall:      0.029)
+ StdAugSystemSolverMultiSolve.......:      0.774 (sys:      0.004 wall:      0.784)
+ LinearSystemScaling................:      0.000 (sys:      0.000 wall:      0.000)
+ LinearSystemSymbolicFactorization..:      0.002 (sys:      0.000 wall:      0.002)
+ LinearSystemFactorization..........:      0.257 (sys:      0.001 wall:      0.259)
+ LinearSystemBackSolve..............:      0.500 (sys:      0.002 wall:      0.507)
+ LinearSystemStructureConverter.....:      0.000 (sys:      0.000 wall:      0.000)
+  LinearSystemStructureConverterInit:      0.000 (sys:      0.000 wall:      0.000)
+QualityFunctionSearch...............:      0.027 (sys:      0.003 wall:      0.030)
+TryCorrector........................:      0.000 (sys:      0.000 wall:      0.000)
+Task1...............................:      0.006 (sys:      0.001 wall:      0.007)
+Task2...............................:      0.010 (sys:      0.000 wall:      0.011)
+Task3...............................:      0.002 (sys:      0.000 wall:      0.003)
+Task4...............................:      0.000 (sys:      0.000 wall:      0.000)
+Task5...............................:      0.006 (sys:      0.000 wall:      0.007)
+Task6...............................:      0.000 (sys:      0.000 wall:      0.000)
+Function Evaluations................:      0.149 (sys:      0.002 wall:      0.152)
+ Objective function.................:      0.002 (sys:      0.000 wall:      0.003)
+ Objective function gradient........:      0.002 (sys:      0.000 wall:      0.002)
+ Equality constraints...............:      0.021 (sys:      0.001 wall:      0.022)
+ Inequality constraints.............:      0.000 (sys:      0.000 wall:      0.000)
+ Equality constraint Jacobian.......:      0.123 (sys:      0.001 wall:      0.124)
+ Inequality constraint Jacobian.....:      0.000 (sys:      0.000 wall:      0.000)
+ Lagrangian Hessian.................:      0.000 (sys:      0.000 wall:      0.000)
+
+EXIT: Optimal Solution Found.
+Total number of variables............................:     6145
+                     variables with only lower bounds:     1024
+                variables with lower and upper bounds:        1
+                     variables with only upper bounds:        0
+Total number of equality constraints.................:     5120
+Total number of inequality constraints...............:     3072
+        inequality constraints with only lower bounds:     2048
+   inequality constraints with lower and upper bounds:        0
+        inequality constraints with only upper bounds:     1024
+
+
+Number of Iterations....: 66
+
+                                   (scaled)                 (unscaled)
+Objective...............:   2.8537021743142987e-03    2.8537021743142987e-03
+Dual infeasibility......:   1.6103650994724508e-06    1.6103650994724508e-06
+Constraint violation....:   5.0705365796977625e-05    5.0705365796977625e-05
+Variable bound violation:   0.0000000000000000e+00    0.0000000000000000e+00
+Complementarity.........:   1.1431452362148691e-10    1.1431452362148691e-10
+Overall NLP error.......:   5.0705365796977625e-05    5.0705365796977625e-05
+
+
+Number of objective function evaluations             = 67
+Number of objective gradient evaluations             = 67
+Number of equality constraint evaluations            = 67
+Number of inequality constraint evaluations          = 68
+Number of equality constraint Jacobian evaluations   = 67
+Number of inequality constraint Jacobian evaluations = 67
+Number of Lagrangian Hessian evaluations             = 0
+Total seconds in IPOPT (w/o function evaluations)    =      0.837
+Total seconds in NLP function evaluations            =      0.123
+
+
+Timing Statistics:
+
+OverallAlgorithm....................:      0.934 (sys:      0.010 wall:      0.961)
+ PrintProblemStatistics.............:      0.000 (sys:      0.000 wall:      0.000)
+ InitializeIterates.................:      0.005 (sys:      0.000 wall:      0.005)
+ UpdateHessian......................:      0.009 (sys:      0.000 wall:      0.009)
+ OutputIteration....................:      0.000 (sys:      0.000 wall:      0.000)
+ UpdateBarrierParameter.............:      0.683 (sys:      0.006 wall:      0.701)
+ ComputeSearchDirection.............:      0.100 (sys:      0.001 wall:      0.104)
+ ComputeAcceptableTrialPoint........:      0.022 (sys:      0.001 wall:      0.023)
+ AcceptTrialPoint...................:      0.001 (sys:      0.000 wall:      0.001)
+ CheckConvergence...................:      0.112 (sys:      0.001 wall:      0.115)
+PDSystemSolverTotal.................:      0.755 (sys:      0.004 wall:      0.774)
+ PDSystemSolverSolveOnce............:      0.728 (sys:      0.004 wall:      0.746)
+ ComputeResiduals...................:      0.024 (sys:      0.000 wall:      0.025)
+ StdAugSystemSolverMultiSolve.......:      0.673 (sys:      0.003 wall:      0.688)
+ LinearSystemScaling................:      0.000 (sys:      0.000 wall:      0.000)
+ LinearSystemSymbolicFactorization..:      0.002 (sys:      0.000 wall:      0.002)
+ LinearSystemFactorization..........:      0.215 (sys:      0.001 wall:      0.225)
+ LinearSystemBackSolve..............:      0.442 (sys:      0.001 wall:      0.446)
+ LinearSystemStructureConverter.....:      0.000 (sys:      0.000 wall:      0.000)
+  LinearSystemStructureConverterInit:      0.000 (sys:      0.000 wall:      0.000)
+QualityFunctionSearch...............:      0.024 (sys:      0.003 wall:      0.026)
+TryCorrector........................:      0.000 (sys:      0.000 wall:      0.000)
+Task1...............................:      0.005 (sys:      0.001 wall:      0.006)
+Task2...............................:      0.009 (sys:      0.000 wall:      0.009)
+Task3...............................:      0.002 (sys:      0.000 wall:      0.002)
+Task4...............................:      0.000 (sys:      0.000 wall:      0.000)
+Task5...............................:      0.006 (sys:      0.000 wall:      0.006)
+Task6...............................:      0.000 (sys:      0.000 wall:      0.000)
+Function Evaluations................:      0.119 (sys:      0.002 wall:      0.123)
+ Objective function.................:      0.001 (sys:      0.000 wall:      0.001)
+ Objective function gradient........:      0.002 (sys:      0.000 wall:      0.002)
+ Equality constraints...............:      0.012 (sys:      0.001 wall:      0.013)
+ Inequality constraints.............:      0.000 (sys:      0.000 wall:      0.000)
+ Equality constraint Jacobian.......:      0.103 (sys:      0.001 wall:      0.106)
+ Inequality constraint Jacobian.....:      0.000 (sys:      0.000 wall:      0.000)
+ Lagrangian Hessian.................:      0.000 (sys:      0.000 wall:      0.000)
+
+EXIT: Optimal Solution Found.
+Total number of variables............................:     6145
+                     variables with only lower bounds:     1024
+                variables with lower and upper bounds:        1
+                     variables with only upper bounds:        0
+Total number of equality constraints.................:     5120
+Total number of inequality constraints...............:     3072
+        inequality constraints with only lower bounds:     2048
+   inequality constraints with lower and upper bounds:        0
+        inequality constraints with only upper bounds:     1024
+
+
+Number of Iterations....: 13
+
+                                   (scaled)                 (unscaled)
+Objective...............:   2.8572887957833029e-03    2.8572887957833029e-03
+Dual infeasibility......:   5.0385127840245673e-06    5.0385127840245673e-06
+Constraint violation....:   1.4144177433415839e-06    1.4144177433415839e-06
+Variable bound violation:   0.0000000000000000e+00    0.0000000000000000e+00
+Complementarity.........:   3.0344550444624053e-10    3.0344550444624053e-10
+Overall NLP error.......:   5.0385127840245673e-06    5.0385127840245673e-06
+
+
+Number of objective function evaluations             = 14
+Number of objective gradient evaluations             = 14
+Number of equality constraint evaluations            = 14
+Number of inequality constraint evaluations          = 15
+Number of equality constraint Jacobian evaluations   = 14
+Number of inequality constraint Jacobian evaluations = 14
+Number of Lagrangian Hessian evaluations             = 0
+Total seconds in IPOPT (w/o function evaluations)    =      0.151
+Total seconds in NLP function evaluations            =      0.025
+
+
+Timing Statistics:
+
+OverallAlgorithm....................:      0.174 (sys:      0.002 wall:      0.176)
+ PrintProblemStatistics.............:      0.000 (sys:      0.000 wall:      0.000)
+ InitializeIterates.................:      0.006 (sys:      0.000 wall:      0.006)
+ UpdateHessian......................:      0.002 (sys:      0.000 wall:      0.002)
+ OutputIteration....................:      0.000 (sys:      0.000 wall:      0.000)
+ UpdateBarrierParameter.............:      0.126 (sys:      0.001 wall:      0.127)
+ ComputeSearchDirection.............:      0.012 (sys:      0.000 wall:      0.013)
+ ComputeAcceptableTrialPoint........:      0.004 (sys:      0.000 wall:      0.004)
+ AcceptTrialPoint...................:      0.000 (sys:      0.000 wall:      0.000)
+ CheckConvergence...................:      0.023 (sys:      0.000 wall:      0.024)
+PDSystemSolverTotal.................:      0.133 (sys:      0.001 wall:      0.134)
+ PDSystemSolverSolveOnce............:      0.128 (sys:      0.000 wall:      0.128)
+ ComputeResiduals...................:      0.004 (sys:      0.000 wall:      0.005)
+ StdAugSystemSolverMultiSolve.......:      0.119 (sys:      0.000 wall:      0.120)
+ LinearSystemScaling................:      0.000 (sys:      0.000 wall:      0.000)
+ LinearSystemSymbolicFactorization..:      0.002 (sys:      0.000 wall:      0.002)
+ LinearSystemFactorization..........:      0.042 (sys:      0.000 wall:      0.042)
+ LinearSystemBackSolve..............:      0.073 (sys:      0.000 wall:      0.073)
+ LinearSystemStructureConverter.....:      0.000 (sys:      0.000 wall:      0.000)
+  LinearSystemStructureConverterInit:      0.000 (sys:      0.000 wall:      0.000)
+QualityFunctionSearch...............:      0.005 (sys:      0.001 wall:      0.006)
+TryCorrector........................:      0.000 (sys:      0.000 wall:      0.000)
+Task1...............................:      0.001 (sys:      0.000 wall:      0.001)
+Task2...............................:      0.002 (sys:      0.000 wall:      0.002)
+Task3...............................:      0.000 (sys:      0.000 wall:      0.000)
+Task4...............................:      0.000 (sys:      0.000 wall:      0.000)
+Task5...............................:      0.001 (sys:      0.000 wall:      0.001)
+Task6...............................:      0.000 (sys:      0.000 wall:      0.000)
+Function Evaluations................:      0.024 (sys:      0.000 wall:      0.025)
+ Objective function.................:      0.000 (sys:      0.000 wall:      0.000)
+ Objective function gradient........:      0.000 (sys:      0.000 wall:      0.000)
+ Equality constraints...............:      0.002 (sys:      0.000 wall:      0.003)
+ Inequality constraints.............:      0.000 (sys:      0.000 wall:      0.000)
+ Equality constraint Jacobian.......:      0.021 (sys:      0.000 wall:      0.022)
+ Inequality constraint Jacobian.....:      0.000 (sys:      0.000 wall:      0.000)
+ Lagrangian Hessian.................:      0.000 (sys:      0.000 wall:      0.000)
+
+EXIT: Optimal Solution Found.
+Total number of variables............................:     6145
+                     variables with only lower bounds:     1024
+                variables with lower and upper bounds:        1
+                     variables with only upper bounds:        0
+Total number of equality constraints.................:     5120
+Total number of inequality constraints...............:     3072
+        inequality constraints with only lower bounds:     2048
+   inequality constraints with lower and upper bounds:        0
+        inequality constraints with only upper bounds:     1024
+
+
+Number of Iterations....: 17
+
+                                   (scaled)                 (unscaled)
+Objective...............:   2.8576258790676025e-03    2.8576258790676025e-03
+Dual infeasibility......:   1.6123246142887666e-09    1.6123246142887666e-09
+Constraint violation....:   1.8386918935325847e-08    1.8386918935325847e-08
+Variable bound violation:   0.0000000000000000e+00    0.0000000000000000e+00
+Complementarity.........:   1.0066388054601588e-11    1.0066388054601588e-11
+Overall NLP error.......:   1.8386918935325847e-08    1.8386918935325847e-08
+
+
+Number of objective function evaluations             = 18
+Number of objective gradient evaluations             = 18
+Number of equality constraint evaluations            = 18
+Number of inequality constraint evaluations          = 19
+Number of equality constraint Jacobian evaluations   = 18
+Number of inequality constraint Jacobian evaluations = 18
+Number of Lagrangian Hessian evaluations             = 0
+Total seconds in IPOPT (w/o function evaluations)    =      0.211
+Total seconds in NLP function evaluations            =      0.032
+
+
+Timing Statistics:
+
+OverallAlgorithm....................:      0.240 (sys:      0.002 wall:      0.243)
+ PrintProblemStatistics.............:      0.000 (sys:      0.000 wall:      0.000)
+ InitializeIterates.................:      0.007 (sys:      0.000 wall:      0.008)
+ UpdateHessian......................:      0.002 (sys:      0.000 wall:      0.002)
+ OutputIteration....................:      0.000 (sys:      0.000 wall:      0.000)
+ UpdateBarrierParameter.............:      0.174 (sys:      0.001 wall:      0.175)
+ ComputeSearchDirection.............:      0.017 (sys:      0.000 wall:      0.017)
+ ComputeAcceptableTrialPoint........:      0.006 (sys:      0.000 wall:      0.006)
+ AcceptTrialPoint...................:      0.006 (sys:      0.000 wall:      0.006)
+ CheckConvergence...................:      0.028 (sys:      0.000 wall:      0.029)
+PDSystemSolverTotal.................:      0.183 (sys:      0.001 wall:      0.184)
+ PDSystemSolverSolveOnce............:      0.176 (sys:      0.001 wall:      0.177)
+ ComputeResiduals...................:      0.006 (sys:      0.000 wall:      0.006)
+ StdAugSystemSolverMultiSolve.......:      0.168 (sys:      0.001 wall:      0.168)
+ LinearSystemScaling................:      0.000 (sys:      0.000 wall:      0.000)
+ LinearSystemSymbolicFactorization..:      0.002 (sys:      0.000 wall:      0.002)
+ LinearSystemFactorization..........:      0.059 (sys:      0.000 wall:      0.059)
+ LinearSystemBackSolve..............:      0.104 (sys:      0.000 wall:      0.104)
+ LinearSystemStructureConverter.....:      0.000 (sys:      0.000 wall:      0.000)
+  LinearSystemStructureConverterInit:      0.000 (sys:      0.000 wall:      0.000)
+QualityFunctionSearch...............:      0.006 (sys:      0.001 wall:      0.007)
+TryCorrector........................:      0.000 (sys:      0.000 wall:      0.000)
+Task1...............................:      0.001 (sys:      0.000 wall:      0.002)
+Task2...............................:      0.002 (sys:      0.000 wall:      0.003)
+Task3...............................:      0.000 (sys:      0.000 wall:      0.001)
+Task4...............................:      0.000 (sys:      0.000 wall:      0.000)
+Task5...............................:      0.001 (sys:      0.000 wall:      0.002)
+Task6...............................:      0.000 (sys:      0.000 wall:      0.000)
+Function Evaluations................:      0.032 (sys:      0.000 wall:      0.032)
+ Objective function.................:      0.000 (sys:      0.000 wall:      0.000)
+ Objective function gradient........:      0.000 (sys:      0.000 wall:      0.001)
+ Equality constraints...............:      0.003 (sys:      0.000 wall:      0.004)
+ Inequality constraints.............:      0.000 (sys:      0.000 wall:      0.000)
+ Equality constraint Jacobian.......:      0.028 (sys:      0.000 wall:      0.028)
+ Inequality constraint Jacobian.....:      0.000 (sys:      0.000 wall:      0.000)
+ Lagrangian Hessian.................:      0.000 (sys:      0.000 wall:      0.000)
+
+EXIT: Optimal Solution Found.
